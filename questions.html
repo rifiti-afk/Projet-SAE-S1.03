@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Questions – SAE S1</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/VM.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container-fluid">
+    
+    <a class="navbar-brand" href="index.html">SAE S1</a>
+
+    <!-- Bouton menu (responsive) -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
+      aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Liens de navigation -->
+    <div class="collapse navbar-collapse" id="navbarContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Dossier d’étude</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="gantt.html">Diagramme</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="questions.html">Questions</a>
+        </li>
+
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+<main class="container">
+  <h1 class="mb-4">Questions</h1>
+
+  <section class="mb-3">
+    <h2>Qu'est que la virtualisation ?</h2>
+    <p>La virtualisation est une encapsulation. Celle-ci consiste a installer une machine virtuelle au sein d'une machine physique. </p>
+  </section>
+
+  <section class="mb-3">
+    <h2>Quelle est la différence entre émulateur, simulateur et outil de virtualisation ?</h2>
+    <p>La simulation consiste a tenter de ressembler a quelque chose. le but n'est pas d'être une copie mais d'y ressembler. Les outils de virtualisation eux onsistent a ce comporter de la meme facon que l'objectif en utilisant des outils déjà présents. Enfin un émulateur est une reproduction complète du système visé. On recrée intégralement notre objectif en traduisant tout le code de fonction du système dans le langage compris de notre machine.</p>
+  </section>
+
+  <section class="mb-3">
+    <h2>Qu'elle est le Type de virtualisation pour les environnements VirtualBox, VmWare Workstation et Stratus ?</h2>
+    <p>C'est environnement utilise une émulation c'est a dire comme dit ci-dessus ils recréent une machine au complet qui n'a pas de différence au niveau du fonctionnement qu'une machine physique.</p>
+  </section>
+
+  <section class="mb-3">
+    <h2>Forme de sauvegarde de la machine virtuelle créée ?</h2>
+    <p>Notre machine virtuelle est accessible via VirtualBox et est stockée sous forme de fichier</p>
+  </section>
+
+  <section class="mb-3">
+    <h2>Explication de tous les choix techniques possibles et justification de vos choix pendant la création de la machine
+virtuelle avec copies d’écran.</h2>
+    <p>Pour le système d'exploitation nous avons utilisées la dernière version d'Ubuntu que nous avons trouvées. De plus pour le site de la machine virtuelle nous avons choisit VirtualBox. Pour ce qui est du stockage notre machine hébergeant la VM n'ayant pas énormément d'espace de stockage nous avons décidé d'alloué le minimum de stockage possible a celle-ci. </p>
+  </section>
+<section class="mb-5">
+  <figure class="text-center">
+    <img 
+      src="img/2.png"
+      alt="Illustration du projet SAE S1"
+      class="img-fluid image-projet"
+    >
+    <figcaption class="mt-2 text-muted">
+      Figure 1 – Préceptes de la machine virtuelle 
+    </figcaption>
+  </figure>
+</section>
+<section class="mb-5">
+
+  <figure class="text-center">
+    <img 
+      src="img/3.png"
+      alt="Illustration du projet SAE S1"
+      class="img-fluid image-projet"
+    >
+    <figcaption class="mt-2 text-muted">
+      Figure 2 – Version de l'OS
+    </figcaption>
+  </figure>
+</section>
+<section class="mb-5">
+
+  <figure class="text-center">
+    <img 
+      src="img/4.png"
+      alt="Illustration du projet SAE S1"
+      class="img-fluid image-projet"
+    >
+    <figcaption class="mt-2 text-muted">
+      Figure 3 – Connexion
+    </figcaption>
+  </figure>
+</section>
+<section class="mb-5">
+
+  <figure class="text-center">
+    <img 
+      src="img/1.png"
+      alt="Illustration du projet SAE S1"
+      class="img-fluid image-projet"
+    >
+    <figcaption class="mt-2 text-muted">
+      Figure 4 – résumé de la VM
+    </figcaption>
+  </figure>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <p class="mb-0">SAE S1 – Compte rendu de la SAE</p>
+  </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
